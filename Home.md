@@ -4,7 +4,31 @@ I made a rough [wireframe](https://github.com/littae2/UXE-Attendance/wiki/Resear
 When I make the prototype, I intend on making different versions to further test which users would prefer. 
 
 ***
+# Competitor Analysis
+## Attendance Codes:
+* O - Online
+* A - Absent
+* N - Not Required
+* L - Late
+* P - Present
+* E - Explained
+* S - Sick
+* C - Class Canceled 
 
+### Current interaction: 
+* keyboard letter corresponding to attendance type 
+* user _has_ to click onto next user. I would like to implement an automatic next user or tab functionality
+* Has a fill down function which copies the first students attendance status to all students
+* stream hopping is a current issue as it currently combines both streams of students into the roll
+***
+# Client Requests
+* See which is the current session (class 1 or 2)
+* wants to see previous attendance
+* wants an easy Yes or No option
+* wants a simplified mobile version
+* wants to see student image, name, preferred name, and preferred pronouns 
+* wants to keep current attendance codes
+***
 # Technologies
 * Svelte Kit – a more rounded version of svelte. I want to use this as I have the practice of svelte but using svelte kit I hope I can improve on my skill of making it modular. 
 * Tailwind CSS – I chose this because when looking up which technologies to use, this came up regularly. Additionally, when researching, I came across DaisyUI which is a plugin for Tailwind and it helps with making a more uniformed looking site with primary, secondary colour usage. 
