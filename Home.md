@@ -5,6 +5,7 @@ When I make the prototype, I intend on making different versions to further test
 
 ***
 # Competitor Analysis
+
 ## Attendance Codes:
 * O - Online
 * A - Absent
@@ -16,6 +17,7 @@ When I make the prototype, I intend on making different versions to further test
 * C - Class Canceled 
 
 ### Current interaction: 
+[Current site screenshot](https://raw.githubusercontent.com/littae2/UXE-Attendance/main/Current-System.png)
 * keyboard letter corresponding to attendance type 
 * user _has_ to click onto next user. I would like to implement an automatic next user or tab functionality
 * Has a fill down function which copies the first students attendance status to all students
